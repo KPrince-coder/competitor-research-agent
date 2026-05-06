@@ -1,0 +1,61 @@
+/* 🔍 Intelligence Analyst Dark Theme
+   Professional research & competitive analysis aesthetic
+   Deep slate with teal accents and amber warnings
+*/
+
+:root.dark {
+  /* Base colors — deep slate */
+  --background: 222 30% 8%;
+  --foreground: 210 20% 92%;
+  --primary: 175 65% 55%;
+  --primary-foreground: 222 30% 8%;
+  --secondary: 38 92% 55%;
+  --secondary-foreground: 222 30% 8%;
+  --muted: 222 20% 14%;
+  --muted-foreground: 215 15% 58%;
+
+  /* Accent & interactive */
+  --accent: 222 20% 18%;
+  --accent-hover: 222 20% 22%;
+  --accent-foreground: 210 20% 92%;
+
+  /* Status colors */
+  --destructive: 0 72% 55%;
+  --destructive-foreground: 0 0% 98%;
+  --success: 160 60% 45%;
+  --success-foreground: 0 0% 98%;
+
+  /* Component colors */
+  --card: 222 25% 11%;
+  --card-foreground: 210 20% 92%;
+  --popover: 222 25% 13%;
+  --popover-foreground: 210 20% 92%;
+
+  /* Form colors */
+  --border: 222 15% 20%;
+  --input: 222 15% 18%;
+  --ring: 175 65% 55%;
+
+  /* Link colors */
+  --link: 175 65% 60%;
+  --link-hover: 175 65% 50%;
+  --link-visited: 175 50% 55%;
+
+  /* Special effects */
+  --glass: 222 30% 8% / 0.4;
+
+  /* Chart colors — analyst palette */
+  --chart-1: 175 65% 55%;
+  --chart-2: 38 92% 55%;
+  --chart-3: 200 70% 55%;
+  --chart-4: 280 55% 60%;
+  --chart-5: 0 72% 55%;
+
+  --table-border-color: rgba(100, 200, 190, 0.1);
+  --user-message-bg-color: hsl(222, 20%, 15%);
+
+  /* Shimmer effect */
+  --shimmer-base: 175 65% 55%;
+  --shimmer-highlight: 175 65% 75%;
+  --shimmer-highlight-opacity: 0.5;
+}

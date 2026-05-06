@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "ui": {
+      "enabled": true,
+      "description": "Browser-based UI capabilities including visual components, voice assistance, and memory bank"
+    },
+    "telegram": {
+      "url": "https://api.agentplace.io/mcp/ext/telegram/t_ifol43E7P6Qms1J4hzMiBIV5vHmV2tL1",
+      "headers": {
+        "X-MCP-Auth": "s_cu3uJ51Xd0lb18yXSWMcbnkfIjdBOhJFvwnqnqkuGcY"
+      }
+    },
+    "notion": {
+      "url": "https://api.agentplace.io/mcp/ext/notion/t_2NulHxXJjHRU6kRk2RjiWTSgMEXKhlRT",
+      "headers": {
+        "X-MCP-Auth": "s_L7vFyy3TplKbD7L0m0nYKnQm3xWvVPWu2_BBrF7BAQs"
+      }
+    }
+  }
+}
